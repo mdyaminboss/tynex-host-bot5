@@ -17,7 +17,7 @@ from telegram.ext import (
 # CONFIG — এখানে নিজের তথ্য বসাও
 # ============================================================
 BOT_TOKEN = "9225490975:AAGPZrtO1Kwc6g9y14G4GTfAkoU3dBzVyVs"
-RAILWAY_API_TOKEN = "rlwy_acct_4wNJBVUl4eXfnpdMOD8ZBZKI2f0jSyH7AZ3eVq4A"
+RAILWAY_API_TOKEN = "rlwy_wksp_JBMIQOcvYSTVrEAm32mw1ORHMIqcyQVREp1KplgN"
 ADMIN_ID = 8017553129  # এখানে নিজের Telegram Numeric ID বসাও
 MAX_UPLOAD_MB = 20
 
